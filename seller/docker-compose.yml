@@ -20,13 +20,16 @@ services:
       - backend.env
     environment:
       - DASHBOARD_URL=http://localhost:9000/
-      - ALLOWED_HOSTS=localhost,127.0.0.1,api,192.168.100.100
+      - ALLOWED_HOSTS=localhost,127.0.0.1,api,192.168.100.100,api.0prekers.online
+      - PUBLIC_URL=https://api.0prekers.online
 
   dashboard:
     image: ghcr.io/saleor/saleor-dashboard:3.23
     ports:
       - 9000:80
     restart: unless-stopped
+    environment:
+      - API_URL=http://192.168.100.100:8000/graphql/
 
   db:
     image: library/postgres:15-alpine

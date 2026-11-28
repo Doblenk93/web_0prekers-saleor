@@ -15,16 +15,16 @@
 
 export const brandConfig = {
 	/** Site name used in titles, metadata, and headers */
-	siteName: "Saleor Store",
+	siteName: "0prekers",
 
 	/** Legal entity name for copyright notices */
-	copyrightHolder: "Saleor Store",
+	copyrightHolder: "0prekers1",
 
 	/** Organization name for structured data (JSON-LD) */
-	organizationName: "Saleor Store",
+	organizationName: "0prekers2",
 
 	/** Default brand name for products without a brand */
-	defaultBrand: "Saleor Store",
+	defaultBrand: "0prekers3",
 
 	/** Tagline/description for the store */
 	tagline: "Discover our collection.",
@@ -33,10 +33,10 @@ export const brandConfig = {
 	description: "Shop our collection.",
 
 	/** Logo aria-label for accessibility */
-	logoAriaLabel: "Store",
+	logoAriaLabel: "0prekers4",
 
 	/** Title template - %s will be replaced with page title */
-	titleTemplate: "%s | Saleor Store",
+	titleTemplate: "%s | Store",
 
 	/** Social media handles */
 	social: {
